@@ -1,0 +1,136 @@
+{
+  "dataset": "CS2_38",
+  "arm": "C",
+  "name": "Chaotic-DBO-ResidualMLP",
+  "label": "Chaotic DBO (initialization only)",
+  "color": "#248e75",
+  "initialization": "logistic",
+  "multi_elite_guidance": false,
+  "optimizer": "chaotic",
+  "residual_module": true,
+  "parameters": {
+    "seq_len": 64,
+    "learning_rate": 0.0008254,
+    "d_model": 128,
+    "dropout": 0.2949,
+    "batch_size": 64,
+    "d_ff": 256,
+    "n_heads": 8,
+    "period": 8,
+    "num_p": 12,
+    "stable_len": 8,
+    "attn_dropout": 0.3,
+    "mlp_hidden": 64,
+    "mlp_dropout": 0.3666666666666667,
+    "mlp_learning_rate": 0.001,
+    "ia_layers": 1,
+    "ca_layers": 1
+  },
+  "input_columns": [
+    "HI1",
+    "HI3",
+    "HI4",
+    "HI5",
+    "HI8",
+    "HI9",
+    "HI10",
+    "SOH"
+  ],
+  "data": {
+    "source": "data/CS2_38.csv",
+    "sha256": "7113bc2cb54a4e82b299768c9673cdeff1d0f8613620d2dc2f0e2cc877389703",
+    "source_rows": 943,
+    "accepted_rows": 942,
+    "excluded_cycles": [
+      1067
+    ],
+    "bounds": [
+      471,
+      565,
+      659,
+      753
+    ],
+    "first_cycle": 1,
+    "last_cycle": 981,
+    "automatic_terminal_filter": {
+      "method": "isolated_terminal_cycle_gap_v1",
+      "automatic": true,
+      "gap_threshold_cycles": 30,
+      "comparison": ">",
+      "scope": "final row only; single pass; no recursive removal",
+      "uses_SOH_or_health_factors": false,
+      "uses_model_metrics": false,
+      "uses_battery_id_or_cycle_id_allowlist": false,
+      "source_rows": 943,
+      "accepted_rows": 942,
+      "previous_cycle": 981,
+      "source_last_cycle": 1067,
+      "terminal_gap_cycles": 86,
+      "missing_intermediate_cycles": 85,
+      "removed_cycles": [
+        1067
+      ],
+      "reason": "isolated_final_record_after_long_cycle_gap"
+    }
+  },
+  "bounds": [
+    471,
+    565,
+    659,
+    753
+  ],
+  "split": [
+    0.5,
+    0.1,
+    0.1,
+    0.1,
+    0.2
+  ],
+  "history": 64,
+  "horizon": 8,
+  "seed": 2004,
+  "residual_module_definition": "MLP with eight observed TimeBridge errors and valid-length flag",
+  "preprocessing": {
+    "columns": [
+      "HI1",
+      "HI3",
+      "HI4",
+      "HI5",
+      "HI8",
+      "HI9",
+      "HI10",
+      "SOH"
+    ],
+    "fill": [
+      5710.6873010017225,
+      2309.4820786047785,
+      3.8711091445882726,
+      3.9103183174133234,
+      0.0133132255881295,
+      2387.196808399225,
+      0.0959900841116905,
+      0.9081393448684008
+    ],
+    "mean": [
+      5714.051078511272,
+      2371.146143658339,
+      3.9277267961737876,
+      3.9123142221981237,
+      0.013572836639317479,
+      2452.6343612335413,
+      0.108539316953494,
+      0.9134649218268556
+    ],
+    "std": [
+      396.9254378883817,
+      260.24692677045607,
+      0.512976649751708,
+      0.017832728277745333,
+      0.0024609930841460134,
+      149.38073835121034,
+      0.026856774988462114,
+      0.040192803623210115
+    ]
+  },
+  "frozen_base_sha256": "b3c01da1c81438ae9d06224df032c0e5dc6705a1bb43503a5b93a29705578947"
+}

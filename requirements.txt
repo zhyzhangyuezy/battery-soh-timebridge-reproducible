@@ -1,0 +1,14 @@
+# Install a compatible CPU or CUDA build of PyTorch separately.
+numpy>=1.23.5,<3
+pandas>=1.5.3,<3
+scipy>=1.10,<2
+matplotlib>=3.7,<4
+einops>=0.6,<1
+reformer-pytorch>=1.4.4,<2
+tqdm>=4.65,<5
+PyWavelets>=1.4,<2
+openpyxl>=3.1,<4
+xlrd>=2.0,<3
+scikit-learn>=1.2,<2
+joblib>=1.2,<2
+xgboost>=1.7,<4

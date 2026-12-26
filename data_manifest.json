@@ -1,0 +1,152 @@
+{
+  "source": "CALCE CS2 processed cycle-level data",
+  "source_url": "https://calce.umd.edu/battery-data",
+  "model_input_columns": [
+    "HI1",
+    "HI3",
+    "HI4",
+    "HI5",
+    "HI8",
+    "HI9",
+    "HI10",
+    "SOH"
+  ],
+  "cells": {
+    "CS2_35": {
+      "path": "data/CS2_35.csv",
+      "sha256": "bf03f831ecd74f0f1e1b34698ffb471491cb56d30ec3269fcb5e5c45041f29bc",
+      "rows_in_csv": 807,
+      "rows_after_exclusion": 807,
+      "excluded_cycles": [],
+      "bounds": [
+        403,
+        484,
+        564,
+        645
+      ],
+      "first_cycle": 1,
+      "last_accepted_cycle": 835,
+      "automatic_terminal_filter": {
+        "method": "isolated_terminal_cycle_gap_v1",
+        "automatic": true,
+        "gap_threshold_cycles": 30,
+        "comparison": ">",
+        "scope": "final row only; single pass; no recursive removal",
+        "uses_SOH_or_health_factors": false,
+        "uses_model_metrics": false,
+        "uses_battery_id_or_cycle_id_allowlist": false,
+        "source_rows": 807,
+        "accepted_rows": 807,
+        "previous_cycle": 834,
+        "source_last_cycle": 835,
+        "terminal_gap_cycles": 1,
+        "missing_intermediate_cycles": 0,
+        "removed_cycles": [],
+        "reason": null
+      }
+    },
+    "CS2_36": {
+      "path": "data/CS2_36.csv",
+      "sha256": "4fa8d876452a09907507f7c540b454d3fb66bc0f6fe27ec22d92ebe0b92f9d1e",
+      "rows_in_csv": 944,
+      "rows_after_exclusion": 944,
+      "excluded_cycles": [],
+      "bounds": [
+        472,
+        566,
+        660,
+        755
+      ],
+      "first_cycle": 1,
+      "last_accepted_cycle": 976,
+      "automatic_terminal_filter": {
+        "method": "isolated_terminal_cycle_gap_v1",
+        "automatic": true,
+        "gap_threshold_cycles": 30,
+        "comparison": ">",
+        "scope": "final row only; single pass; no recursive removal",
+        "uses_SOH_or_health_factors": false,
+        "uses_model_metrics": false,
+        "uses_battery_id_or_cycle_id_allowlist": false,
+        "source_rows": 944,
+        "accepted_rows": 944,
+        "previous_cycle": 975,
+        "source_last_cycle": 976,
+        "terminal_gap_cycles": 1,
+        "missing_intermediate_cycles": 0,
+        "removed_cycles": [],
+        "reason": null
+      }
+    },
+    "CS2_37": {
+      "path": "data/CS2_37.csv",
+      "sha256": "9d9898f656700b4444e286ae95f623a8de26d7e8fbd3630bed618fdab20e182b",
+      "rows_in_csv": 1005,
+      "rows_after_exclusion": 1005,
+      "excluded_cycles": [],
+      "bounds": [
+        502,
+        603,
+        703,
+        804
+      ],
+      "first_cycle": 1,
+      "last_accepted_cycle": 1043,
+      "automatic_terminal_filter": {
+        "method": "isolated_terminal_cycle_gap_v1",
+        "automatic": true,
+        "gap_threshold_cycles": 30,
+        "comparison": ">",
+        "scope": "final row only; single pass; no recursive removal",
+        "uses_SOH_or_health_factors": false,
+        "uses_model_metrics": false,
+        "uses_battery_id_or_cycle_id_allowlist": false,
+        "source_rows": 1005,
+        "accepted_rows": 1005,
+        "previous_cycle": 1042,
+        "source_last_cycle": 1043,
+        "terminal_gap_cycles": 1,
+        "missing_intermediate_cycles": 0,
+        "removed_cycles": [],
+        "reason": null
+      }
+    },
+    "CS2_38": {
+      "path": "data/CS2_38.csv",
+      "sha256": "7113bc2cb54a4e82b299768c9673cdeff1d0f8613620d2dc2f0e2cc877389703",
+      "rows_in_csv": 943,
+      "rows_after_exclusion": 942,
+      "excluded_cycles": [
+        1067
+      ],
+      "bounds": [
+        471,
+        565,
+        659,
+        753
+      ],
+      "first_cycle": 1,
+      "last_accepted_cycle": 981,
+      "automatic_terminal_filter": {
+        "method": "isolated_terminal_cycle_gap_v1",
+        "automatic": true,
+        "gap_threshold_cycles": 30,
+        "comparison": ">",
+        "scope": "final row only; single pass; no recursive removal",
+        "uses_SOH_or_health_factors": false,
+        "uses_model_metrics": false,
+        "uses_battery_id_or_cycle_id_allowlist": false,
+        "source_rows": 943,
+        "accepted_rows": 942,
+        "previous_cycle": 981,
+        "source_last_cycle": 1067,
+        "terminal_gap_cycles": 86,
+        "missing_intermediate_cycles": 85,
+        "removed_cycles": [
+          1067
+        ],
+        "reason": "isolated_final_record_after_long_cycle_gap"
+      }
+    }
+  }
+}

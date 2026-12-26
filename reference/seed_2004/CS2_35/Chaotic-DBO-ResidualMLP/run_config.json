@@ -1,0 +1,132 @@
+{
+  "dataset": "CS2_35",
+  "arm": "C",
+  "name": "Chaotic-DBO-ResidualMLP",
+  "label": "Chaotic DBO (initialization only)",
+  "color": "#248e75",
+  "initialization": "logistic",
+  "multi_elite_guidance": false,
+  "optimizer": "chaotic",
+  "residual_module": true,
+  "parameters": {
+    "seq_len": 64,
+    "learning_rate": 0.001,
+    "d_model": 128,
+    "dropout": 0.0,
+    "batch_size": 16,
+    "d_ff": 64,
+    "n_heads": 8,
+    "period": 8,
+    "num_p": 4,
+    "stable_len": 2,
+    "attn_dropout": 0.04795661057774893,
+    "mlp_hidden": 16,
+    "mlp_dropout": 0.4,
+    "mlp_learning_rate": 0.0009753837154344837,
+    "ia_layers": 1,
+    "ca_layers": 1
+  },
+  "input_columns": [
+    "HI1",
+    "HI3",
+    "HI4",
+    "HI5",
+    "HI8",
+    "HI9",
+    "HI10",
+    "SOH"
+  ],
+  "data": {
+    "source": "data/CS2_35.csv",
+    "sha256": "bf03f831ecd74f0f1e1b34698ffb471491cb56d30ec3269fcb5e5c45041f29bc",
+    "source_rows": 807,
+    "accepted_rows": 807,
+    "excluded_cycles": [],
+    "bounds": [
+      403,
+      484,
+      564,
+      645
+    ],
+    "first_cycle": 1,
+    "last_cycle": 835,
+    "automatic_terminal_filter": {
+      "method": "isolated_terminal_cycle_gap_v1",
+      "automatic": true,
+      "gap_threshold_cycles": 30,
+      "comparison": ">",
+      "scope": "final row only; single pass; no recursive removal",
+      "uses_SOH_or_health_factors": false,
+      "uses_model_metrics": false,
+      "uses_battery_id_or_cycle_id_allowlist": false,
+      "source_rows": 807,
+      "accepted_rows": 807,
+      "previous_cycle": 834,
+      "source_last_cycle": 835,
+      "terminal_gap_cycles": 1,
+      "missing_intermediate_cycles": 0,
+      "removed_cycles": [],
+      "reason": null
+    }
+  },
+  "bounds": [
+    403,
+    484,
+    564,
+    645
+  ],
+  "split": [
+    0.5,
+    0.1,
+    0.1,
+    0.1,
+    0.2
+  ],
+  "history": 64,
+  "horizon": 8,
+  "seed": 2004,
+  "residual_module_definition": "MLP with eight observed TimeBridge errors and valid-length flag",
+  "preprocessing": {
+    "columns": [
+      "HI1",
+      "HI3",
+      "HI4",
+      "HI5",
+      "HI8",
+      "HI9",
+      "HI10",
+      "SOH"
+    ],
+    "fill": [
+      5765.964251432975,
+      2233.7859538301127,
+      3.7756601060011072,
+      3.9051561069488505,
+      0.0151959817409126,
+      2402.937581825216,
+      0.0923885703086853,
+      0.910596197995764
+    ],
+    "mean": [
+      5818.5711041784225,
+      2242.36727961297,
+      3.888568328645483,
+      3.905294424889986,
+      0.015297327539992423,
+      2424.3307961495148,
+      0.09247793397743705,
+      0.9177707912777333
+    ],
+    "std": [
+      321.10372900855725,
+      168.4350121594266,
+      0.4690651947253432,
+      0.008870998826170297,
+      0.002013823545135901,
+      74.69515275084328,
+      0.002689605219780995,
+      0.035301047543629345
+    ]
+  },
+  "frozen_base_sha256": "364f2514db023d314ae7000d0795c28fd32820a8f5e33f23fc380d59bf0bc15c"
+}

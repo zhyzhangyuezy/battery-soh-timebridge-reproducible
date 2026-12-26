@@ -1,0 +1,22 @@
+{
+  "dataset": "CS2_36",
+  "history": 64,
+  "horizon": 8,
+  "seeds": [
+    2004
+  ],
+  "split": [
+    0.5,
+    0.1,
+    0.1,
+    0.1,
+    0.2
+  ],
+  "data_sha256": "4fa8d876452a09907507f7c540b454d3fb66bc0f6fe27ec22d92ebe0b92f9d1e",
+  "bounds": [
+    472,
+    566,
+    660,
+    755
+  ]
+}

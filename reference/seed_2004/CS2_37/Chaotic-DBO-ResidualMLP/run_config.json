@@ -1,0 +1,132 @@
+{
+  "dataset": "CS2_37",
+  "arm": "C",
+  "name": "Chaotic-DBO-ResidualMLP",
+  "label": "Chaotic DBO (initialization only)",
+  "color": "#248e75",
+  "initialization": "logistic",
+  "multi_elite_guidance": false,
+  "optimizer": "chaotic",
+  "residual_module": true,
+  "parameters": {
+    "seq_len": 64,
+    "learning_rate": 0.00092164,
+    "d_model": 128,
+    "dropout": 0.0,
+    "batch_size": 64,
+    "d_ff": 64,
+    "n_heads": 2,
+    "period": 2,
+    "num_p": 2,
+    "stable_len": 6,
+    "attn_dropout": 0.03634432208099261,
+    "mlp_hidden": 32,
+    "mlp_dropout": 0.4,
+    "mlp_learning_rate": 0.0005704738199808477,
+    "ia_layers": 1,
+    "ca_layers": 1
+  },
+  "input_columns": [
+    "HI1",
+    "HI3",
+    "HI4",
+    "HI5",
+    "HI8",
+    "HI9",
+    "HI10",
+    "SOH"
+  ],
+  "data": {
+    "source": "data/CS2_37.csv",
+    "sha256": "9d9898f656700b4444e286ae95f623a8de26d7e8fbd3630bed618fdab20e182b",
+    "source_rows": 1005,
+    "accepted_rows": 1005,
+    "excluded_cycles": [],
+    "bounds": [
+      502,
+      603,
+      703,
+      804
+    ],
+    "first_cycle": 1,
+    "last_cycle": 1043,
+    "automatic_terminal_filter": {
+      "method": "isolated_terminal_cycle_gap_v1",
+      "automatic": true,
+      "gap_threshold_cycles": 30,
+      "comparison": ">",
+      "scope": "final row only; single pass; no recursive removal",
+      "uses_SOH_or_health_factors": false,
+      "uses_model_metrics": false,
+      "uses_battery_id_or_cycle_id_allowlist": false,
+      "source_rows": 1005,
+      "accepted_rows": 1005,
+      "previous_cycle": 1042,
+      "source_last_cycle": 1043,
+      "terminal_gap_cycles": 1,
+      "missing_intermediate_cycles": 0,
+      "removed_cycles": [],
+      "reason": null
+    }
+  },
+  "bounds": [
+    502,
+    603,
+    703,
+    804
+  ],
+  "split": [
+    0.5,
+    0.1,
+    0.1,
+    0.1,
+    0.2
+  ],
+  "history": 64,
+  "horizon": 8,
+  "seed": 2004,
+  "residual_module_definition": "MLP with eight observed TimeBridge errors and valid-length flag",
+  "preprocessing": {
+    "columns": [
+      "HI1",
+      "HI3",
+      "HI4",
+      "HI5",
+      "HI8",
+      "HI9",
+      "HI10",
+      "SOH"
+    ],
+    "fill": [
+      5731.038788616497,
+      2223.097925484588,
+      3.7813097091827865,
+      3.90578964710235,
+      0.0141334131743692,
+      2379.7885113383672,
+      0.0903240889310836,
+      0.9085048667976932
+    ],
+    "mean": [
+      5716.6082988790395,
+      2239.143669295065,
+      3.8147737143588074,
+      3.906549253938676,
+      0.01433143653033147,
+      2385.880184062845,
+      0.09052387405320465,
+      0.9064371623900306
+    ],
+    "std": [
+      418.50217924948896,
+      182.63424636768957,
+      0.49582030631665486,
+      0.015811129192457463,
+      0.002559141800303904,
+      87.75865268534514,
+      0.002519965277661626,
+      0.03967219796491473
+    ]
+  },
+  "frozen_base_sha256": "76aaa79470df85e94a37593b296c81a659e0b3f34f5509b43f0610e6814d276b"
+}

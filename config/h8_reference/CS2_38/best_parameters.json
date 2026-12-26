@@ -1,0 +1,25 @@
+{
+  "parameters": {
+    "seq_len": 64,
+    "learning_rate": 0.0001003,
+    "d_model": 32,
+    "dropout": 0.0033,
+    "batch_size": 16,
+    "d_ff": 64,
+    "n_heads": 4,
+    "period": 8,
+    "num_p": 2,
+    "stable_len": 2,
+    "attn_dropout": 0.1712699227913763,
+    "mlp_hidden": 64,
+    "mlp_dropout": 0.01,
+    "mlp_learning_rate": 0.0007074604856829166,
+    "ia_layers": 1,
+    "ca_layers": 1
+  },
+  "validation_rmse": 0.005843319747575979,
+  "objective_calls": 48,
+  "generations_completed": 6,
+  "early_stopped": true,
+  "unique_candidates": 45
+}
